@@ -8,6 +8,7 @@ _Call Calendar_ project includes:
 * adding funding agencies calls;
 * researchers' applications to the specific call;
 * matching calls with researchers profiles/research interests;
+* notifying researchers about the calls;
 * creating different filters, etc.
 
 The system was divided and upgraded into back and front office.
