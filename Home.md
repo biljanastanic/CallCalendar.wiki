@@ -9,4 +9,5 @@ _Call Calendar_ project includes:
 * researchers' applications to the specific call;
 * matching calls with researchers profiles/research interests;
 * creating different filters, etc.
+
 The system was divided and upgraded into back and front office.
