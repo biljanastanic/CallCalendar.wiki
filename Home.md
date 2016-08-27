@@ -7,7 +7,7 @@ This project represents an extension of the existing system at Mälardalen Unive
 _Call Calendar_ project includes: 
 * adding funding agencies' calls;
 * researchers' applications to the specific call;
-* matching calls with researchers profiles/research interests;
+* matching calls with researchers' profiles/research interests;
 * notifying researchers about the calls;
 * creating different filters, etc.
 
